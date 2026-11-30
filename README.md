@@ -33,7 +33,7 @@ This repository compares three rehearsal-free, prompt-based continual learning m
 2. Run sections 0 to 5. They define everything and include two checks: the ViT weights are compared against `timm` (section 3.2), and every method is run once on random inputs (section 4.6).
 3. In section 1.1, `quick_test=True` runs every method on a small subset for one epoch, to check the pipeline. Set it to `False` for real runs.
 4. Run the experiment cells in sections 6, 8 and 10 one at a time. Results are written to Google Drive after every task, and an interrupted run resumes from the last finished task when its cell is run again.
-5. Sections 7 and 8 rebuild the tables and plots from the saved result files. `python figures/make_result_figures.py results figures` does the same outside Colab.
+5. Sections 7 and 8 rebuild the tables and plots from the saved result files.
 
 CIFAR-100, ImageNet-R and the pretrained weights are downloaded automatically.
 
